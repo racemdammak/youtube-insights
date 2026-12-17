@@ -1,0 +1,5 @@
+node_modules
+.next
+__pycache__
+*.tsbuildinfo
+next-env.d.ts

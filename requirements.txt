@@ -1,0 +1,4 @@
+yt-dlp[default]
+faster-whisper
+av<18  # faster-whisper 1.2.1 fails to open audio with newer versions
+pillow
